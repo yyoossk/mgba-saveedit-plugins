@@ -1,0 +1,24 @@
+{
+  "name": "ドラゴンクエストモンスターズ2 マルタのふしぎな鍵 イルの冒険用",
+  "game": "BQIJ",
+  "saveSize": 32768,
+  "entries": [
+    {
+      "label": "所持金",
+      "offset": "0x3B1A",
+      "type": "u32",
+      "min": 0,
+      "max": 16777215
+    }
+  ],
+  "checksum": [
+    {
+      "offset": "0x3F98",
+      "type": "u16",
+      "algorithm": "sum",
+      "from": "0x0",
+      "to": "0x3EC0",
+      "add": "0xA38"
+    }
+  ]
+}
