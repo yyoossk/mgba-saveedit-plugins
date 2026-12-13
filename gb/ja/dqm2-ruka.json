@@ -1,0 +1,23 @@
+{
+  "name": "ドラゴンクエストモンスターズ2 マルタのふしぎな鍵 ルカの旅立ち用",
+  "game": "BQLJ",
+  "saveSize": 32768,
+  "entries": [
+    {
+      "label": "お金（ゴールド）",
+      "offset": "0x3B1A",
+      "type": "u16"
+    }
+  ],
+  "checksum": [
+    {
+      "offset": "0x3F98",
+      "type": "u16",
+      "endian": "little",
+      "algorithm": "sum",
+      "from": "0x3B00",
+      "to": "0x3E00",
+      "add": "0x9700"
+    }
+  ]
+}

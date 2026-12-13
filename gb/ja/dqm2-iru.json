@@ -15,10 +15,11 @@
     {
       "offset": "0x3F98",
       "type": "u16",
+      "endian": "little",
       "algorithm": "sum",
-      "from": "0x0",
-      "to": "0x3EC0",
-      "add": "0xA38"
+      "from": "0x3B00",
+      "to": "0x3E00",
+      "add": "0x9700"
     }
   ]
 }
